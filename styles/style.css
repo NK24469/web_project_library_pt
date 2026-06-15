@@ -113,14 +113,13 @@
 
 .staff__cards {
   max-width: 760px;
-  margin: auto;
+  margin: 68px auto;
   display: flex;
   flex-wrap: wrap;
   gap: 40px;
-  justify-content: start;
+  justify-content: center;
   list-style-type: none;
   padding: 0;
-  margin-top: 68px;
 }
 
 .card {
