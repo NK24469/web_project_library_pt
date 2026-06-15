@@ -113,7 +113,7 @@
 
 .staff__cards {
   max-width: 760px;
-  margin: 68px auto auto;
+  margin: 68px auto 0;
   display: flex;
   flex-wrap: wrap;
   gap: 40px;
@@ -356,11 +356,10 @@
 
 .footer__column_content_hours {
   margin-left: auto;
-  margin-right: 80px;
 }
 
 .footer__column_content_social {
-  margin: 0;
+  margin-left: 80px;
 }
 
 .footer__logo {
@@ -370,7 +369,7 @@
 
 .footer__column-heading {
   font-size: 16px;
-  margin: 0;
+  margin: 0 0 20px;
 }
 
 .footer__list {
